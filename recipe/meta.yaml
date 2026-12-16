@@ -1,13 +1,13 @@
 {% set name = "anymap-ts" %}
-{% set version = "1.0.0" %}
+{% set version = "1.0.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/78/cd/b5a292a2795c92e8ae83c99e1291e36d84cad5115f81c6857dfac7712c9e/anymap_ts-{{ version }}.tar.gz
-  sha256: aa8f38594b53a44ac212ed24927313d516089782c714e11191fdd3c4632674a1
+  url: https://files.pythonhosted.org/packages/65/68/e45d039a4f1035d7bbabb012e2328c03658d99c1449adcc53fd1a09e7bb1/anymap_ts-{{ version }}.tar.gz
+  sha256: 9de82486f24f055d19640b4f73cc623b76b38c51c014ef710e211aa66f502864
 
 build:
   entry_points:
